@@ -1,10 +1,10 @@
 # Elif Işıl Beşgür · Portfolyo (2025, ilk sürüm)
 
-**🔗 Canlı site: [elifisilportfolyo-eski.vercel.app](https://elifisilportfolyo-eski.vercel.app)**
+**🔗 Canlı site: [elifisilportfolyo.vercel.app](https://elifisilportfolyo.vercel.app)**
 
 Bilgisayar mühendisliği 2. sınıftayken React ile hazırladığım ilk kişisel portfolyo sitem. Bu depo, sitenin Mayıs 2025'teki hâlini arşiv olarak saklıyor.
 
-> ✨ Portfolyomun güncel hâli için: [elifisilportfolyo.vercel.app](https://elifisilportfolyo.vercel.app) · [kaynak kodu](https://github.com/elifisilbesgur/elifisilportfolyo)
+> ✨ Portfolyomun güncel hâli için: [isilportfolyo.vercel.app](https://isilportfolyo.vercel.app)
 
 ## Özellikler
 
